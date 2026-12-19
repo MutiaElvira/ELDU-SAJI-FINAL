@@ -1,0 +1,11 @@
+{
+  "title": "ELDU SAJI",
+  "description": "A role-based login prototype for owners and employees, with smooth transitions between layers and working conditional flows for entering and managing information.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
